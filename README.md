@@ -73,8 +73,15 @@ Coming soon!
 
 ## Connect with Me
 
-- [LinkedIn](https://www.linkedin.com/in/dennis-muoki-098390114/ )
-- [GitHub](https://github.com/DennisMuoki )
+I enjoy connecting with fellow data analysts, finance professionals, business intelligence practitioners, mentors, and organizations interested in data-driven solutions.
+
+I welcome opportunities to collaborate, exchange ideas, learn from others, and contribute to meaningful analytical projects.
+
+GitHub: DennisMuoki
+LinkedIn: www.linkedin.com/in/dennismuoki
+Medium: https://medium.com/@infolinkmuoki
+
+- Turning financial data into insights. Turning insights into better decisions. 
 
 Thanks for visiting my profile! 🚀
 
