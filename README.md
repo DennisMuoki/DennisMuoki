@@ -1,26 +1,38 @@
 # Hi, I'm [Dennis Muoki](https://github.com/DennisMuoki ) 👋
 
-## Financial Insight Analyst 📊
+## Financial Insight Analyst | Data Analytics | Business Intelligence 📊
 
-Welcome to my GitHub profile! I am passionate about using data to uncover insights, solve business problems, and support better decision-making.
+Welcome to my GitHub! I am a Finance and Accounting Professional passionate about transforming financial and business data into meaningful insights that support informed decision-making. 
 
-## Table of Contents
+My professional background combines financial reporting, bookkeeping, reconciliations, tax compliance, payroll, and financial analysis with a growing expertise in data analytics and business intelligence. 
 
-- [About Me](#about-me)
-- [Skills](#skills)
-- [Projects](#projects)
-- [Articles](#articles)
-- [Connect with Me](#connect-with-me)
+I believe that data becomes valuable when it tells a story, reveals opportunities, and helps businesses make better decisions.
 
 ## About Me
 
-I am a Finance and Accounting Professional passionate about using data to uncover insights, solve business problems, and support better decision-making.
+I have over 5 years of experience in finance and accounting, with a strong interest in applying data analytics to financial and business challenges.
 
-My current focus is transitioning into Data Analytics, strengthening my technical skills, and applying analytical techniques to real-world business and financial data.
+My journey into data analytics has expanded my ability to work with data beyond traditional financial reporting. I am developing practical skills in data extraction, cleaning, transformation, analysis, visualization, and storytelling.
+
+I enjoy working on projects that connect financial performance with business operations, using analytical tools to uncover trends, identify patterns, and communicate actionable insights.
+
+My current learning and project focus includes:
+
+- Financial and business data analysis.
+
+- Data cleaning, transformation, and validation.
+
+- SQL querying and relational database analysis.
+
+- Interactive dashboards and business intelligence.
+
+- Financial performance reporting and visualization.
+
+- Data-driven decision-making and business storytelling.
 
 ## Skills
 
-### Data Analysis & Visualization
+### Data Analysis & Business Intelligence
 
 ![Advanced Excel](https://img.shields.io/badge/Advanced%20Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white )
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=sqlite&logoColor=white )
