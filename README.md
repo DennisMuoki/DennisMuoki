@@ -20,39 +20,37 @@ I build practical analytics projects that turn business data into clear insights
 - Data validation, financial reporting, and business performance analysis
 - Analytical storytelling for operational and commercial decisions
 
-## Featured analytics projects
+## Featured projects
 
-### [NovaEdge Retail Sales Performance Analysis](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis)
+The projects are grouped in the requested order: Excel analysis first, SQL and Excel workflows next, and Power BI dashboard projects after that.
 
-A 2024 retail sales and profitability case study across five countries using Excel, Power Query, Power Pivot, and DAX. The project examines monthly profit, discount bands, product volume, country sales, and an interactive dashboard.
+### 1. [Datafrik Retail Sales Performance Analytics](https://github.com/DennisMuoki/Datafrik-Retail-Sales-Performance-Analytics)
 
-- [Dashboard gallery](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis#dashboard)
-- [Excel project companion](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis/blob/main/NovaEdge_Retail_Sales_Performance_Analysis.xlsx)
+Retail sales performance analysis built around Excel-based data preparation, PivotTables, dashboard reporting, and business insights.
 
-### [FestiveMart Christmas Retail Intelligence Project](https://github.com/DennisMuoki/festivemart-christmas-retail-intelligence-project)
+### 2. [NovaEdge Retail Sales Performance Analysis](https://github.com/DennisMuoki/Novaedge-Retail-Sales-Performance-Analysis)
 
-A Power BI retail analysis of 2025 sales, profit, Christmas-season performance, products, stores, regions, channels, and order status. The repository includes documented DAX, Power Query, dashboard pages, screenshots, and an Excel companion.
+NovaEdge Retail’s 2024 sales analysis across five countries, covering monthly profitability, discount bands, product volume, country sales, and dashboard visuals using Excel, Power Query, Power Pivot, and DAX.
 
-### [UK Rail Journey Analysis Project](https://github.com/DennisMuoki/uk-rail-journey-analysis-project)
+### 3. [Healthcare Operations Analytics Project](https://github.com/DennisMuoki/healthcare-operations-analytics-project)
 
-A Power BI analysis of UK rail journey performance, revenue, and reliability using Power Query, data modeling, DAX measures, and an interactive dashboard.
+Healthcare operations analysis using MySQL data cleaning, Excel PivotTables, KPI reporting, and an interactive dashboard.
 
-### [SavorMetrics Restaurant Analytics Project](https://github.com/DennisMuoki/savormetrics-restaurant-analytics-project)
+### 4. [Amazon E-Commerce Revenue Analytics Project](https://github.com/DennisMuoki/amazon-ecommerce-revenue-analytics-project)
 
-A restaurant analytics project using MySQL, Power Query, Power Pivot, DAX, PivotTables, and an interactive dashboard to document restaurant-order performance.
+SQL-to-Excel e-commerce revenue analysis using SQL, Power Query, PivotTables, analytical measures, and dashboard reporting.
 
-### [Amazon E-Commerce Revenue Analytics Project](https://github.com/DennisMuoki/amazon-ecommerce-revenue-analytics-project)
+### 5. [SavorMetrics Restaurant Analytics Project](https://github.com/DennisMuoki/savormetrics-restaurant-analytics-project)
 
-An end-to-end SQL-to-Excel e-commerce revenue workflow using Power Query, PivotTables, analytical measures, and a dashboard.
+Restaurant analytics using MySQL, Power Query, Power Pivot, DAX, PivotTables, and an interactive dashboard.
 
-### [Healthcare Operations Analytics Project](https://github.com/DennisMuoki/healthcare-operations-analytics-project)
+### 6. [UK Rail Journey Analysis Project](https://github.com/DennisMuoki/uk-rail-journey-analysis-project)
 
-A healthcare operations analysis using MySQL data cleaning, Excel PivotTables, KPI reporting, and an interactive dashboard.
+UK rail journey performance, revenue, and reliability analysis using Power Query, data modeling, DAX measures, and an interactive Power BI dashboard.
 
-## Other repositories
+### 7. [FestiveMart Christmas Retail Intelligence Project](https://github.com/DennisMuoki/festivemart-christmas-retail-intelligence-project)
 
-- [Datafrik Retail Sales Performance Analytics](https://github.com/DennisMuoki/Datafrik-Retail-Sales-Performance-Analytics)
-- [Restaurant Tipping Analysis](https://github.com/DennisMuoki/Restaurant_Tipping_Analysis)
+Christmas retail sales and profit analysis using Power BI, DAX, Power Query, documented dashboard pages, seasonal analysis, product and store performance, and an Excel documentation companion.
 
 ## Writing
 
