@@ -52,6 +52,10 @@ UK rail journey performance, revenue, and reliability analysis using Power Query
 
 Christmas retail sales and profit analysis using Power BI, DAX, Power Query, documented dashboard pages, seasonal analysis, product and store performance, and an Excel documentation companion.
 
+### 8. [Restaurant Tipping Analysis](https://github.com/DennisMuoki/Restaurant_Tipping_Analysis)
+
+Restaurant sales and customer analytics using Python, Pandas, Matplotlib, and Seaborn to analyze tipping behavior, dining patterns, party size, and the relationship between bills and tips.
+
 ## Writing
 
 - [The Retail Profit Playbook: What 2024 Sales Data Reveals About NovaEdge](https://medium.com/@infolinkmuoki/the-retail-profit-playbook-what-2024-sales-data-reveals-about-novaedge-1a47324e9805)
